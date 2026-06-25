@@ -1,0 +1,9 @@
+version: 0.0
+Resourses:
+  -TargetServices:
+    Type: AWS::ECS::TargetServices
+    Properties:
+      TaskDefinition: "<TASK_DEFINITION>"
+      LoadBalancerInfo:
+        ContainerName: "ctn-cicd-hdon-cont"
+        ContainerPort: "80"
